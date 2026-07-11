@@ -19,6 +19,9 @@ if (! defined('ABSPATH')) {
 
 define('ORIGIN_VERSION', wp_get_theme()->get('Version'));
 
+require_once get_template_directory() . '/inc/class-origin-github-theme-updater.php';
+Origin_GitHub_Theme_Updater::register();
+
 if (! function_exists('origin_setup')) {
 	/**
 	 * 注册主题能力、菜单和编辑器支持。
